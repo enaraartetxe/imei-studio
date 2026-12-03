@@ -292,6 +292,8 @@ img,svg{display:block;max-width:100%}
   opacity:0;transform:translateY(8px);transition:.3s;
 }
 .project:hover .project-visual:after{opacity:1;transform:none}
+:root:lang(en) .project-visual:after{content:"Explore project ↗"}
+:root:lang(eu) .project-visual:after{content:"Ikusi proiektua ↗"}
 .project-meta{
   display:flex;justify-content:space-between;gap:16px;
   padding-top:16px;transition:transform .35s;
@@ -524,6 +526,7 @@ img,svg{display:block;max-width:100%}
 .contact-copy p{max-width:300px;color:var(--muted);font-size:12px;line-height:1.8}
 .contact-details{margin-top:48px;display:grid;gap:13px;font-size:11px}
 .contact-details span{color:var(--muted);display:inline-block;width:76px}
+.contact-details .contact-value{color:inherit;width:auto}
 .contact-form{border-top:1px solid var(--line)}
 .field{padding:20px 0 12px;border-bottom:1px solid var(--line);transition:border-color .25s}
 .field label{
@@ -666,6 +669,11 @@ footer{background:var(--dark);color:var(--paper);padding:34px var(--gutter) 26px
   .booking-copy > p,.booking-steps,.booking-note{max-width:620px}
   .resource-block{grid-template-columns:1fr;gap:36px}
   .resource-copy > p{max-width:620px}
+}
+
+/* Los textos del menú en euskera son más largos */
+@media(max-width:900px){
+  :root:lang(eu) .nav-links{gap:12px}
 }
 
 @media(max-width:760px){

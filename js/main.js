@@ -23,6 +23,14 @@ function setLanguage(language){
     }
   });
 
+  [["i18nAria","[data-i18n-aria]","aria-label"],["i18nContent","[data-i18n-content]","content"]]
+  .forEach(([dataKey,selector,attribute])=>{
+    document.querySelectorAll(selector).forEach(element=>{
+      const value=translations[language][element.dataset[dataKey]];
+      if(value)element.setAttribute(attribute,value);
+    });
+  });
+
   const menuToggle=document.getElementById("menuToggle");
   const isOpen=document.getElementById("navLinks").classList.contains("open");
   menuToggle.textContent=isOpen

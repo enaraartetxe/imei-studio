@@ -142,7 +142,7 @@ function formatServicePrice(raw){
   const number=parseNumber(text);
   if(number!==null){
     return new Intl.NumberFormat(
-      currentLanguage==="es"?"es-ES":"en-GB",
+      currentLanguage==="en"?"en-GB":"es-ES",
       {style:"currency",currency:"EUR",minimumFractionDigits:0,maximumFractionDigits:2}
     ).format(number);
   }

@@ -8,7 +8,7 @@ const estimateDescription=document.getElementById("estimateDescription");
 
 function formatCurrency(value){
   return new Intl.NumberFormat(
-    currentLanguage==="es"?"es-ES":"en-GB",
+    currentLanguage==="en"?"en-GB":"es-ES",
     {style:"currency",currency:"EUR",maximumFractionDigits:0}
   ).format(value);
 }
@@ -17,7 +17,7 @@ function calculateBudget(){
   let meters=Number(squareMeters.value);
 
   if(!meters||meters<10){
-    estimatedPrice.textContent=currentLanguage==="es"?"Introduce al menos 10 m²":"Enter at least 10 m²";
+    estimatedPrice.textContent=translations[currentLanguage].estimateMin;
     estimateDescription.textContent="";
     return;
   }
@@ -57,10 +57,14 @@ function calculateBudget(){
   estimatedPrice.textContent=
     formatCurrency(minimum)+" — "+formatCurrency(maximum);
 
+  const descriptionKey={
+    residencial:"estimateResidential",
+    comercial:"estimateCommercial",
+    oficina:"estimateOffice"
+  }[space];
+
   estimateDescription.textContent=
-    currentLanguage==="es"
-    ?`Estimación para ${meters} m² de ${space==="residencial"?"vivienda":space==="comercial"?"espacio comercial":"oficina"}.`
-    :`Estimate for ${meters} m² of ${space==="residencial"?"residential space":space==="comercial"?"commercial space":"office space"}.`;
+    translations[currentLanguage][descriptionKey].replace("{m}",meters);
 }
 
 [spaceType,squareMeters,serviceType].forEach(element=>{

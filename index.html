@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#eeeef1">
-<meta name="description" content="IMEI Studio — Estudio de interiorismo y dirección creativa para espacios que cuentan historias.">
-<title>IMEI Studio — Interiorismo con intención</title>
+<meta name="description" data-i18n-content="metaDescription" content="IMEI Studio — Estudio de interiorismo y dirección creativa para espacios que cuentan historias.">
+<title data-i18n="pageTitle">IMEI Studio — Interiorismo con intención</title>
 
 <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -28,9 +28,10 @@
       <a href="#contacto" data-i18n="nav4">Contacto</a>
     </nav>
 
-    <select class="language-select" id="languageSelect" aria-label="Seleccionar idioma">
+    <select class="language-select" id="languageSelect" data-i18n-aria="langLabel" aria-label="Seleccionar idioma">
       <option value="es">ES</option>
       <option value="en">EN</option>
+      <option value="eu">EU</option>
     </select>
 
     <button class="menu-toggle" id="menuToggle" aria-expanded="false">Menú +</button>
@@ -79,7 +80,7 @@
 </svg>
 
 <div class="scroll-cue" data-i18n="scroll">Desliza para descubrir</div>
-<div class="hero-bottom">Bilbao · Interiorismo & dirección creativa</div>
+<div class="hero-bottom" data-i18n="heroBottom">Bilbao · Interiorismo & dirección creativa</div>
 
 <div class="hero-content">
 <h1 data-i18n="heroTitle">Espacios<br>con <em>alma.</em></h1>
@@ -460,7 +461,7 @@ min="0"
 max="100"
 value="50"
 class="comparison-range"
-id="comparisonRange"
+id="comparisonRange" data-i18n-aria="rangeLabel"
 aria-label="Deslizador para comparar antes y después"
 >
 </div>
@@ -498,7 +499,7 @@ Cada proyecto es diferente. Hemos creado esta calculadora para ofrecerte una pri
 
 <div class="calc-field">
 <label for="squareMeters" data-i18n="metersLabel">Superficie en metros cuadrados</label>
-<input id="squareMeters" type="number" min="10" max="2000" value="80" placeholder="Ej. 80">
+<input id="squareMeters" data-i18n-placeholder="metersPlaceholder" type="number" min="10" max="2000" value="80" placeholder="Ej. 80">
 </div>
 
 <div class="calc-field">
@@ -672,7 +673,7 @@ Cuéntanos qué tienes en mente. Nos encantará conocer tu proyecto y explorar j
 <div class="contact-details">
 <div><span>Email</span><a href="mailto:hola@imeistudio.com">hola@imeistudio.com</a></div>
 <div><span data-i18n="phoneLabel">Teléfono</span><a href="tel:+34944000123">+34 944 000 123</a></div>
-<div><span data-i18n="studioLabel">Estudio</span>Bilbao, País Vasco</div>
+<div><span data-i18n="studioLabel">Estudio</span><span class="contact-value" data-i18n="location">Bilbao, País Vasco</span></div>
 </div>
 </div>
 
@@ -684,7 +685,7 @@ Cuéntanos qué tienes en mente. Nos encantará conocer tu proyecto y explorar j
 </div>
 <div class="field">
 <label for="email" data-i18n="emailLabel">Correo electrónico</label>
-<input id="email" name="email" type="email" placeholder="tu@email.com" required autocomplete="email" aria-describedby="emailError">
+<input id="email" name="email" data-i18n-placeholder="emailPlaceholder" type="email" placeholder="tu@email.com" required autocomplete="email" aria-describedby="emailError">
 <span class="field-error" id="emailError" aria-live="polite"></span>
 </div>
 <div class="field">
@@ -698,7 +699,7 @@ Cuéntanos qué tienes en mente. Nos encantará conocer tu proyecto y explorar j
 
 <!-- Campo trampa anti-spam (invisible para personas) -->
 <div class="hp-field" aria-hidden="true">
-<label for="_gotcha">No rellenar</label>
+<label for="_gotcha" data-i18n="honeypotLabel">No rellenar</label>
 <input id="_gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
 </div>
 
@@ -724,7 +725,7 @@ Cuéntanos qué tienes en mente. Nos encantará conocer tu proyecto y explorar j
 
 <div class="footer-col">
 <div class="eyebrow" data-i18n="footerVisit">Ven a vernos</div>
-<p>Bilbao, País Vasco<br>España</p>
+<p data-i18n="locationFooter">Bilbao, País Vasco<br>España</p>
 <p style="margin-top:14px">
 <a href="mailto:hola@imeistudio.com">hola@imeistudio.com</a><br>
 <a href="tel:+34944000123">+34 944 000 123</a>
@@ -753,7 +754,7 @@ Cuéntanos qué tienes en mente. Nos encantará conocer tu proyecto y explorar j
 <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
 <div class="modal-content">
 
-<button class="modal-close" id="modalClose" aria-label="Cerrar ventana">×</button>
+<button class="modal-close" id="modalClose" data-i18n-aria="modalClose" aria-label="Cerrar ventana">×</button>
 
 <div class="modal-heading">
 <div class="eyebrow" id="modalCategory">PROYECTO</div>
